@@ -1,5 +1,3 @@
-From <https://web.archive.org/web/20160329154752/http://rfxcmd.eu/?page_id=131>:
-
 ### Introduction
 
 MySQL is a open source database. For easy managament via web interface the PhpMyAdmin can be used.

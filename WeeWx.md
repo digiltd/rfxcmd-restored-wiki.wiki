@@ -1,5 +1,3 @@
-From <https://web.archive.org/web/20160329155017/http://rfxcmd.eu/?page_id=84>:
-
 ## Introduction
 
 The WeeWx is an python application with webpage that collects data from several weather stations and present them graphically on the webpage. The WeeWx extension to RFXcmd will make it possible to forward data received from RFX device to WeeWx for presentation.
